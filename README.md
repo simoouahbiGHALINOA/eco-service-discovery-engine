@@ -75,3 +75,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-service-discovery-engine) | [README](https://github.com/simoouahbiGHALINOA/eco-service-discovery-engine#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-service-discovery-engine/blob/main/LICENSE)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Service Discovery Engine
+
+**About 🧭:** Go in-memory registry with expiring ⚙️ service endpoints | ECO-SYS
+
+🧩 **Website:** [https://simoouahbighalinoa.github.io/eco-service-discovery-engine/](https://simoouahbighalinoa.github.io/eco-service-discovery-engine/)
+
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🌮
+
+🐹 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->
